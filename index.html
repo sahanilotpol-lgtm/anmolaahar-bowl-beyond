@@ -6,7 +6,6 @@
   <meta name="theme-color" content="#39000d">
   <meta name="description" content="Fresh, feel-good salads made for your everyday. Explore AnmolAahar's signature bowls and order on WhatsApp in Pune.">
   <title>AnmolAahar — Bowl &amp; Beyond</title>
-  <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -64,41 +63,40 @@
     // Update this one value to configure every WhatsApp and phone link.
     const WHATSAPP_NUMBER = '919045504262'; // India country code + supplied business number.
     const DISPLAY_PHONE = '+91 90455 04262';
-    const PHOTO = id => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=720&q=82`;
     const menus = {
       veg: [
-        {name:'Paneer Tikka Salad',desc:'A satisfying salad bowl with paneer tikka and fresh crunchy vegetables.',price:219,weight:350,cal:370,protein:22,carbs:22,fat:22,fibre:5,photo:'photo-1546069901-ba9599a7e63c'},
-        {name:'Sweet Corn Crunch Salad',desc:'A fresh, crunchy bowl featuring sweet corn and crisp vegetables.',price:189,weight:350,cal:260,protein:9,carbs:38,fat:9,fibre:7,photo:'photo-1490645935967-10de6ba17061'},
-        {name:'Rajma Power Salad',desc:'A hearty protein-forward bowl with rajma and fresh salad vegetables.',price:199,weight:350,cal:290,protein:16,carbs:43,fat:7,fibre:12,photo:'photo-1511690743698-d9d85f2fbf38'},
-        {name:'Mediterranean Chickpea Salad',desc:'A Mediterranean-inspired chickpea bowl with fresh vegetables and herbs.',price:229,weight:350,cal:340,protein:17,carbs:38,fat:15,fibre:10,photo:'photo-1771074168450-11e3f8b7aa53'},
-        {name:'Sprouts Energy Salad',desc:'A light, fresh bowl built around protein-rich sprouts and crunchy vegetables.',price:189,weight:350,cal:230,protein:13,carbs:36,fat:6,fibre:9,photo:'photo-1547592180-85f173990554'},
-        {name:'Crunchy Peanut Salad',desc:'A crunchy salad combining peanuts with fresh vegetables.',price:199,weight:350,cal:350,protein:14,carbs:30,fat:21,fibre:8,photo:'photo-1476224203421-9ac39bcb3327'},
-        {name:'Greek Style Salad',desc:'A Greek-inspired combination of fresh vegetables, cheese and herbs.',price:219,weight:350,cal:290,protein:13,carbs:20,fat:19,fibre:5,photo:'photo-1498837167922-ddd27525d352'},
-        {name:'Broccoli Paneer Power Bowl',desc:'A filling bowl pairing broccoli, paneer and fresh vegetables.',price:239,weight:350,cal:370,protein:23,carbs:26,fat:21,fibre:8,photo:'photo-1512621776951-a57141f2eefd'},
-        {name:'Mexican Fiesta Salad',desc:'A colourful Mexican-inspired bowl with beans, corn and crunchy vegetables.',price:199,weight:350,cal:310,protein:15,carbs:46,fat:8,fibre:11,photo:'photo-1540420773420-3366772f4999'},
-        {name:'Protein Chana Bowl',desc:'A hearty chickpea bowl with fresh vegetables and a flavourful dressing.',price:199,weight:350,cal:315,protein:17,carbs:46,fat:9,fibre:12,photo:'photo-1540189549336-e6e99c3679fe'},
-        {name:'Broccoli Paneer Bowl',desc:'A wholesome broccoli and paneer salad bowl.',price:229,weight:350,cal:355,protein:21,carbs:27,fat:20,fibre:7,photo:'photo-1543353071-873f17a7a088'},
-        {name:'Avocado Cucumber Salad',desc:'A refreshing bowl featuring avocado, cucumber and crisp vegetables.',price:249,weight:350,cal:330,protein:8,carbs:29,fat:23,fibre:10,photo:'photo-1792685094498-774fbc93a3b9'}
+        {name:'Paneer Tikka Salad',desc:'A satisfying salad bowl with paneer tikka and fresh crunchy vegetables.',price:219,weight:350,cal:370,protein:22,carbs:22,fat:22,fibre:5,photo:'assets/menu/veg-paneer-tikka-salad.jpg'},
+        {name:'Sweet Corn Crunch Salad',desc:'A fresh, crunchy bowl featuring sweet corn and crisp vegetables.',price:189,weight:350,cal:260,protein:9,carbs:38,fat:9,fibre:7,photo:'assets/menu/veg-sweet-corn-crunch-salad.jpg'},
+        {name:'Rajma Power Salad',desc:'A hearty protein-forward bowl with rajma and fresh salad vegetables.',price:199,weight:350,cal:290,protein:16,carbs:43,fat:7,fibre:12,photo:'assets/menu/veg-rajma-power-salad.jpg'},
+        {name:'Mediterranean Chickpea Salad',desc:'A Mediterranean-inspired chickpea bowl with fresh vegetables and herbs.',price:229,weight:350,cal:340,protein:17,carbs:38,fat:15,fibre:10,photo:'assets/menu/veg-mediterranean-chickpea-salad.jpg'},
+        {name:'Sprouts Energy Salad',desc:'A light, fresh bowl built around protein-rich sprouts and crunchy vegetables.',price:189,weight:350,cal:230,protein:13,carbs:36,fat:6,fibre:9,photo:'assets/menu/veg-sprouts-energy-salad.jpg'},
+        {name:'Crunchy Peanut Salad',desc:'A crunchy salad combining peanuts with fresh vegetables.',price:199,weight:350,cal:350,protein:14,carbs:30,fat:21,fibre:8,photo:'assets/menu/veg-crunchy-peanut-salad.jpg'},
+        {name:'Greek Style Salad',desc:'A Greek-inspired combination of fresh vegetables, cheese and herbs.',price:219,weight:350,cal:290,protein:13,carbs:20,fat:19,fibre:5,photo:'assets/menu/veg-greek-style-salad.jpg'},
+        {name:'Broccoli Paneer Power Bowl',desc:'A filling bowl pairing broccoli, paneer and fresh vegetables.',price:239,weight:350,cal:370,protein:23,carbs:26,fat:21,fibre:8,photo:'assets/menu/veg-broccoli-paneer-power-bowl.jpg'},
+        {name:'Mexican Fiesta Salad',desc:'A colourful Mexican-inspired bowl with beans, corn and crunchy vegetables.',price:199,weight:350,cal:310,protein:15,carbs:46,fat:8,fibre:11,photo:'assets/menu/veg-mexican-fiesta-salad.jpg'},
+        {name:'Protein Chana Bowl',desc:'A hearty chickpea bowl with fresh vegetables and a flavourful dressing.',price:199,weight:350,cal:315,protein:17,carbs:46,fat:9,fibre:12,photo:'assets/menu/veg-protein-chana-bowl.jpg'},
+        {name:'Broccoli Paneer Bowl',desc:'A wholesome broccoli and paneer salad bowl.',price:229,weight:350,cal:355,protein:21,carbs:27,fat:20,fibre:7,photo:'assets/menu/veg-broccoli-paneer-bowl.jpg'},
+        {name:'Avocado Cucumber Salad',desc:'A refreshing bowl featuring avocado, cucumber and crisp vegetables.',price:249,weight:350,cal:330,protein:8,carbs:29,fat:23,fibre:10,photo:'assets/menu/veg-avocado-cucumber-salad.jpg'}
       ],
       nonveg: [
-        {name:'Classic Grilled Chicken Salad',desc:'Grilled chicken served with fresh, crunchy salad vegetables.',price:249,weight:350,cal:340,protein:34,carbs:22,fat:12,fibre:5,photo:'photo-1504754524776-8f4f37790ca0'},
-        {name:'Mexican Chicken Bowl',desc:'A Mexican-inspired chicken bowl with colourful vegetables and bold flavours.',price:259,weight:350,cal:365,protein:32,carbs:29,fat:12,fibre:7,photo:'photo-1482049016688-2d3e1b311543'},
-        {name:'Chicken Tikka Salad',desc:'Chicken tikka paired with fresh vegetables for a desi-inspired salad bowl.',price:249,weight:350,cal:350,protein:35,carbs:18,fat:14,fibre:4,photo:'photo-1495214783159-3503fd1b572d'},
-        {name:'Creamy Garlic Chicken',desc:'A creamy garlic-flavoured chicken salad with fresh crunchy vegetables.',price:259,weight:350,cal:380,protein:35,carbs:22,fat:17,fibre:4,photo:'photo-1534939561126-855b8675edd7'},
-        {name:'Asian Sesame Chicken',desc:'Chicken and crisp vegetables with an Asian-inspired sesame flavour.',price:259,weight:350,cal:345,protein:34,carbs:21,fat:13,fibre:5,photo:'photo-1504674900247-0877df9cc836'},
-        {name:'Peri Peri Chicken Bowl',desc:'A spicy peri peri chicken bowl with fresh salad vegetables.',price:249,weight:350,cal:350,protein:34,carbs:20,fat:14,fibre:4,photo:'photo-1473093295043-cdd812d0e601'},
-        {name:'Double Protein Salad',desc:'A protein-rich combination of chicken and egg with fresh vegetables.',price:299,weight:350,cal:375,protein:38,carbs:18,fat:16,fibre:4,photo:'photo-1513104890138-7c749659a591'},
-        {name:'Classic Egg Power Bowl',desc:'A satisfying egg-based salad bowl with fresh, crunchy vegetables.',price:249,weight:350,cal:320,protein:18,carbs:25,fat:17,fibre:5,photo:'photo-1509440159596-0249088772ff'},
-        {name:'Chicken Egg Caesar',desc:'Chicken and egg with crisp salad vegetables and Caesar-style dressing.',price:279,weight:350,cal:390,protein:33,carbs:22,fat:19,fibre:4,photo:'photo-1525351484163-7529414344d8'},
-        {name:'Chicken Avocado Bowl',desc:'Grilled chicken and avocado served with fresh salad vegetables.',price:299,weight:350,cal:420,protein:35,carbs:18,fat:25,fibre:7,photo:'photo-1565299624946-b28f40a0ae38'},
-        {name:'Chicken Corn Salad',desc:'A balanced chicken salad with sweet corn and crunchy vegetables.',price:249,weight:350,cal:365,protein:33,carbs:28,fat:13,fibre:5,photo:'photo-1555939594-58d7cb561ad1'},
-        {name:'Masala Egg Salad',desc:'An Indian masala-inspired egg salad with fresh vegetables.',price:249,weight:350,cal:305,protein:18,carbs:20,fat:17,fibre:4,photo:'photo-1565299507177-b0ac66763828'}
+        {name:'Classic Grilled Chicken Salad',desc:'Grilled chicken served with fresh, crunchy salad vegetables.',price:249,weight:350,cal:340,protein:34,carbs:22,fat:12,fibre:5,photo:'assets/menu/nonveg-classic-grilled-chicken-salad.jpg'},
+        {name:'Mexican Chicken Bowl',desc:'A Mexican-inspired chicken bowl with colourful vegetables and bold flavours.',price:259,weight:350,cal:365,protein:32,carbs:29,fat:12,fibre:7,photo:'assets/menu/nonveg-mexican-chicken-bowl.jpg'},
+        {name:'Chicken Tikka Salad',desc:'Chicken tikka paired with fresh vegetables for a desi-inspired salad bowl.',price:249,weight:350,cal:350,protein:35,carbs:18,fat:14,fibre:4,photo:'assets/menu/nonveg-chicken-tikka-salad.jpg'},
+        {name:'Creamy Garlic Chicken',desc:'A creamy garlic-flavoured chicken salad with fresh crunchy vegetables.',price:259,weight:350,cal:380,protein:35,carbs:22,fat:17,fibre:4,photo:'assets/menu/nonveg-creamy-garlic-chicken.jpg'},
+        {name:'Asian Sesame Chicken',desc:'Chicken and crisp vegetables with an Asian-inspired sesame flavour.',price:259,weight:350,cal:345,protein:34,carbs:21,fat:13,fibre:5,photo:'assets/menu/nonveg-asian-sesame-chicken.jpg'},
+        {name:'Peri Peri Chicken Bowl',desc:'A spicy peri peri chicken bowl with fresh salad vegetables.',price:249,weight:350,cal:350,protein:34,carbs:20,fat:14,fibre:4,photo:'assets/menu/nonveg-peri-peri-chicken-bowl.jpg'},
+        {name:'Double Protein Salad',desc:'A protein-rich combination of chicken and egg with fresh vegetables.',price:299,weight:350,cal:375,protein:38,carbs:18,fat:16,fibre:4,photo:'assets/menu/nonveg-double-protein-salad.jpg'},
+        {name:'Classic Egg Power Bowl',desc:'A satisfying egg-based salad bowl with fresh, crunchy vegetables.',price:249,weight:350,cal:320,protein:18,carbs:25,fat:17,fibre:5,photo:'assets/menu/nonveg-classic-egg-power-bowl.jpg'},
+        {name:'Chicken Egg Caesar',desc:'Chicken and egg with crisp salad vegetables and Caesar-style dressing.',price:279,weight:350,cal:390,protein:33,carbs:22,fat:19,fibre:4,photo:'assets/menu/nonveg-chicken-egg-caesar.jpg'},
+        {name:'Chicken Avocado Bowl',desc:'Grilled chicken and avocado served with fresh salad vegetables.',price:299,weight:350,cal:420,protein:35,carbs:18,fat:25,fibre:7,photo:'assets/menu/nonveg-chicken-avocado-bowl.jpg'},
+        {name:'Chicken Corn Salad',desc:'A balanced chicken salad with sweet corn and crunchy vegetables.',price:249,weight:350,cal:365,protein:33,carbs:28,fat:13,fibre:5,photo:'assets/menu/nonveg-chicken-corn-salad.jpg'},
+        {name:'Masala Egg Salad',desc:'An Indian masala-inspired egg salad with fresh vegetables.',price:249,weight:350,cal:305,protein:18,carbs:20,fat:17,fibre:4,photo:'assets/menu/nonveg-masala-egg-salad.jpg'}
       ]
     };
     const grid = document.getElementById('menuGrid');
     const bookingText = name => `Hi AnmolAahar! I am interested in booking ${name}. Please share the details.`;
     function renderMenu(kind){
-      grid.innerHTML = menus[kind].map((item,i)=>`<article class="card"><div class="card-img"><img src="${PHOTO(item.photo)}" alt="Illustrative food photo for ${item.name}" loading="${i<4?'eager':'lazy'}" onerror="this.onerror=null;this.src='assets/hero-salad.png'"><span class="diet">${kind==='veg'?'🥬 Veg':'🍗 Non-veg'}</span></div><div class="card-body"><div class="card-top"><h3>${item.name}</h3><strong class="card-price">₹${item.price}</strong></div><p class="desc">${item.desc}</p><div class="product-meta"><span>~${item.cal} kcal</span><span>${item.weight} g bowl</span></div><div class="nutrition-grid" aria-label="Estimated nutrition per 350 gram serving"><div><strong>~${item.protein} g</strong><span>Protein</span></div><div><strong>~${item.carbs} g</strong><span>Carbs</span></div><div><strong>~${item.fat} g</strong><span>Fat</span></div><div><strong>~${item.fibre} g</strong><span>Fibre</span></div></div><a class="btn btn-dark book-btn wa-link" data-message="${bookingText(item.name)}" href="#">Book now <span class="arrow">↗</span></a></div></article>`).join('');
+      grid.innerHTML = menus[kind].map((item,i)=>`<article class="card"><div class="card-img"><img src="${item.photo}" alt="Illustrative food photo for ${item.name}" loading="${i<4?'eager':'lazy'}" onerror="this.onerror=null;this.src='assets/hero-salad.png'"><span class="diet">${kind==='veg'?'🥬 Veg':'🍗 Non-veg'}</span></div><div class="card-body"><div class="card-top"><h3>${item.name}</h3><strong class="card-price">₹${item.price}</strong></div><p class="desc">${item.desc}</p><div class="product-meta"><span>~${item.cal} kcal</span><span>${item.weight} g bowl</span></div><div class="nutrition-grid" aria-label="Estimated nutrition per 350 gram serving"><div><strong>~${item.protein} g</strong><span>Protein</span></div><div><strong>~${item.carbs} g</strong><span>Carbs</span></div><div><strong>~${item.fat} g</strong><span>Fat</span></div><div><strong>~${item.fibre} g</strong><span>Fibre</span></div></div><a class="btn btn-dark book-btn wa-link" data-message="${bookingText(item.name)}" href="#">Book now <span class="arrow">↗</span></a></div></article>`).join('');
       bindWhatsApp();
     }
     function bindWhatsApp(){document.querySelectorAll('.wa-link').forEach(link=>{link.href=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(link.dataset.message||'Hi AnmolAahar!')}`;link.target='_blank';link.rel='noopener noreferrer';});}

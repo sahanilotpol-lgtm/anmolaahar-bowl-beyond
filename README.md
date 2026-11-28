@@ -8,7 +8,7 @@ Responsive front-end website prototype based on the supplied visual references. 
 - **Brand logo:** The supplied AnmolAahar logo is included at `assets/logo.jpeg` and appears in the header and footer. The header uses a matching burgundy background.
 - **Social link:** Replace the Instagram placeholder link with the brand's profile URL.
 - **Menu:** The 12 vegetarian and 12 non-vegetarian items in the `menus` object follow the supplied menu JSON. Cards show proposed prices, 350 g serving weights, and estimated calories, protein, carbohydrates, fat, and fibre. The page includes a visible nutrition disclaimer; confirm nutrition against standardized recipes before making definitive claims.
-- **Images:** The hero uses the included original image at `assets/hero-salad.png`. Menu and custom bowl photos are illustrative Unsplash images, not confirmed photos of the listed recipes; fonts also load from Google Fonts. Replace remote photos with licensed, accurate brand photography for production.
+- **Images:** The hero uses `assets/hero-salad.png`. Each of the 24 menu items has a matching locally stored generated food image in `assets/menu/`; these images are illustrative and should be replaced with actual product photography when available. Fonts load from Google Fonts.
 
 ## WordPress / Elementor handoff
 
